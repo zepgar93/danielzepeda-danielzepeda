@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **triple ten boot camp**
 
-- 👯 I’m looking to collaborate on **New chalenguer projects**
+- 👯 I’m looking to collaborate on **New challenging projects**
 
 - 👨‍💻 All of my projects are available at [www.linkedin.com/in/daniel-zepedag](www.linkedin.com/in/daniel-zepedag)
 
