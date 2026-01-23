@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [www.linkedin.com/in/daniel-zepedag](www.linkedin.com/in/daniel-zepedag)
 
-- 💬 Ask me about **SAP, Python (pandas, SQL, EXCEL**
+- 💬 Ask me about **SAP, Python (pandas), SQL, EXCEL**
 
 - 📫 How to reach me **Daniel.zepeda.cv@gmail.com**
 
