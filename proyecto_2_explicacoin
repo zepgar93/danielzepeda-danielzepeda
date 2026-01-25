@@ -1,0 +1,15 @@
+Proyecto 2: Predicción de Diabetes mediante Clasificación Binaria
+
+En este proyecto desarrollé un modelo de clasificación para predecir la presencia de diabetes en pacientes basándose en indicadores diagnósticos. El enfoque principal fue el manejo de datos desbalanceados y la interpretación de métricas de rendimiento.
+
+Puntos clave del proyecto:
+
+Preprocesamiento y Limpieza: Tratamiento de valores nulos o inconsistentes en variables críticas como glucosa, presión arterial e IMC.
+
+Análisis Estadístico: Exploración de la distribución de las clases para entender el balance del dataset.
+
+Implementación del Modelo: Uso de algoritmos de clasificación (como Regresión Logística o Árboles de Decisión) para determinar la probabilidad de diagnóstico.
+
+Evaluación de Resultados: Implementación de una Matriz de Confusión y cálculo de métricas como Accuracy, Precision y Recall, fundamentales en proyectos del sector salud.
+
+Stack Tecnológico: Python, Pandas, Scikit-Learn (Classification models & Metrics), Seaborn para visualización de correlaciones.
