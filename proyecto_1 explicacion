@@ -1,0 +1,15 @@
+Proyecto 1: Análisis Predictivo y Modelado de Datos con Python
+
+En este proyecto realicé un flujo completo de Ciencia de Datos aplicado a un conjunto de datos de entrenamiento (housing/ventas). El objetivo principal fue explorar las variables críticas que influyen en los resultados y construir un modelo de regresión lineal desde cero.
+
+Puntos clave del proyecto:
+
+Análisis Exploratorio de Datos (EDA): Limpieza inicial y cálculo de estadísticas descriptivas (media, máximos, mínimos y desviación estándar) para entender la distribución de las variables.
+
+Visualización de Datos: Uso de Seaborn y Matplotlib para identificar correlaciones y tendencias visuales mediante histogramas y diagramas de dispersión.
+
+Ingeniería de Características: Selección de las variables con mayor potencial predictivo basándose en su coeficiente de correlación.
+
+Modelado: Implementación de un modelo de Regresión Lineal utilizando Scikit-Learn, evaluando su precisión mediante la comparación de sets de entrenamiento y prueba.
+
+Stack Tecnológico: Python, Pandas, NumPy, Scikit-Learn, Matplotlib y Seaborn
