@@ -1,0 +1,15 @@
+Proyecto 3: Segmentación de Clientes mediante Clustering (K-Means)
+
+En este proyecto apliqué técnicas de aprendizaje no supervisado para agrupar datos y descubrir estructuras intrínsecas en el conjunto de datos. El objetivo fue identificar segmentos o grupos con características similares para facilitar estrategias personalizadas.
+
+Puntos clave del proyecto:
+
+Determinación de K (Método del Codo): Implementación de la técnica del "Elbow Method" para encontrar el número óptimo de clusters, analizando la inercia del modelo.
+
+Algoritmo K-Means: Configuración y entrenamiento del modelo para la asignación de etiquetas a grupos de datos.
+
+Visualización de Clusters: Uso de diagramas de dispersión (Scatter Plots) con códigos de colores para interpretar espacialmente cómo se agrupan las observaciones.
+
+Interpretación de Centroides: Análisis de las características promedio de cada grupo para definir perfiles específicos (ej. Clientes de alto valor vs. Clientes ocasionales).
+
+Stack Tecnológico: Python, Scikit-Learn (KMeans), Matplotlib, NumPy y Pandas.
